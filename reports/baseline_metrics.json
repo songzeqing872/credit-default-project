@@ -1,0 +1,13 @@
+{
+  "model": "lightgbm_application_only",
+  "n_train": 246008,
+  "n_valid": 61503,
+  "bad_rate_train": 0.08072908198107379,
+  "bad_rate_valid": 0.08072776937710356,
+  "auc": 0.7608301835655489,
+  "ks": 0.3931274092156718,
+  "pr_auc": 0.2520551556315076,
+  "best_iteration": 664,
+  "n_features": 120,
+  "n_categorical": 16
+}

@@ -1,0 +1,12 @@
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+torch==2.15.0
+matplotlib>=3.9
+seaborn>=0.13
+pyyaml>=6.0
+joblib>=1.4
+fastapi>=0.115
+uvicorn>=0.30
+kaggle>=1.6
