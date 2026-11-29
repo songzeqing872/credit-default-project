@@ -97,8 +97,9 @@ LightGBM 与 GRU 的验证集预测做 rank average，避免概率尺度不一�
 
 图：
 
-- reports/score_bins.png
-- reports/calibration_curve.png
+![score bins](reports/score_bins.png)
+
+![calibration curve](reports/calibration_curve.png)
 
 ## 6. 目录
 
